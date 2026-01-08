@@ -1,0 +1,56 @@
+    
+    .container-greed {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 20px;
+        row-gap: 20px;
+
+
+    }
+
+    .thumbnail {
+        width: 100%;
+        margin-bottom: 4px;
+
+    }
+
+    .second-hafe{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+        column-gap: 5px;
+        
+    }
+
+
+    .profile {
+        width: 50px;
+        border-radius: 25px;
+
+
+    }
+
+    .three-line-text {
+        vertical-align: top;
+        display: inline-block;
+    }
+
+    .first-row {
+        margin-top: 0px;
+        margin-bottom: 4px;
+        font-weight: 500;
+
+
+    }
+
+    .second-row {
+        color: grey;
+        font-size: 14px;
+        margin-bottom: 0px;
+        margin-top: 0px;
+    }
+
+    .third-row {
+        color: grey;
+        font-size: 12px;
+        margin-top: 0px
+    }

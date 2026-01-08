@@ -1,0 +1,28 @@
+.top-sections{
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: space-between;
+    border-width: 1px;
+    height: 40px;
+}
+
+.first-part{
+    background-color: lightblue;
+    width: 70px;
+
+}
+
+.second-part{
+    background-color: lightpink;
+    flex: 1;
+    max-width: 500px;
+    margin-right: 30px;
+    margin-left: 50px;
+}
+
+.third-part{
+    background-color: lightblue;
+    width: 70px;
+
+
+}
